@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://murodjonmamurov174-afk.github.io/MBM-INTELLECT-/sitemap.xml
